@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=230&section=header&text=M&fontSize=100&fontColor=F5EDE5&fontAlignY=38&desc=M A Y U K H A   M U L P U R U&descSize=17&descAlignY=78&descColor=F5EDE5" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?](https://images.openai.com/static-rsc-4/_48CJnFHPbW6vKpzw3TW3PmUKj3uMqAQloBn5bJATjRFaLk-r7VPmZhzpZOSIWpVgak8vQABjOm0mwYKmEZtUfHxD6NctcRwOyaZjJRxgVOiXCbzympW83SY5vHmQ-exqclTulwaHy6WVATpZmNGLp0GtNAkF-Akm8IQ7HOmw9d6jYLrSF20JHZykRbxTA0M?purpose=fullsize)type=rect&color=641E2D&height=230&section=header&text=M&fontSize=100&fontColor=F5EDE5&fontAlignY=38&desc=M A Y U K H A   M U L P U R U&descSize=17&descAlignY=78&descColor=F5EDE5" width="100%" />
 
 <sub>THE DIGITAL EDITION · EST. 2026</sub>
 
