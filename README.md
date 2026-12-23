@@ -117,7 +117,7 @@ How digital fashion and virtual experiences can balance creativity with privacy.
 
 <br/>
 
-[GitHub](https://github.com/cyberchic638) &nbsp; · &nbsp; [LinkedIn](www.linkedin.com/in/mayukha-mulpuru-8642132b2)
+[GitHub](https://github.com/cyberchic638) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/mayukha-mulpuru-8642132b2/)
 
 <br/>
 
