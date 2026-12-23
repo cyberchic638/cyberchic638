@@ -1,73 +1,81 @@
 
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?](https://images.openai.com/static-rsc-4/_48CJnFHPbW6vKpzw3TW3PmUKj3uMqAQloBn5bJATjRFaLk-r7VPmZhzpZOSIWpVgak8vQABjOm0mwYKmEZtUfHxD6NctcRwOyaZjJRxgVOiXCbzympW83SY5vHmQ-exqclTulwaHy6WVATpZmNGLp0GtNAkF-Akm8IQ7HOmw9d6jYLrSF20JHZykRbxTA0M?purpose=fullsize)type=rect&color=641E2D&height=230&section=header&text=M&fontSize=100&fontColor=F5EDE5&fontAlignY=38&desc=M A Y U K H A   M U L P U R U&descSize=17&descAlignY=78&descColor=F5EDE5" width="100%" />
-
-<sub>THE DIGITAL EDITION · EST. 2026</sub>
-
-<br/><br/>
-
-# Technology, with a human perspective.
-
-*Exploring the intersection of cybersecurity, digital culture, and responsible innovation.*
+<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=260&section=header&text=𝑀𝑀&fontSize=86&fontColor=F5EDE5&fontAlignY=40&desc=M A Y U K H A   M U L P U R U&descSize=17&descAlignY=72&descColor=D8B9B4" width="100%" />
 
 <br/>
 
-<sub>FLORIDA STATE UNIVERSITY &nbsp; / &nbsp; CYBER CRIMINOLOGY</sub>
+<sub>✧ THE DIGITAL EDITION · VOL. 01 ✧</sub>
+
+<br/><br/>
+
+# 𝑀𝑎𝑦𝑢𝑘ℎ𝑎 𝑀𝑢𝑙𝑝𝑢𝑟𝑢
+
+### 𝑇𝑒𝑐ℎ𝑛𝑜𝑙𝑜𝑔𝑦, 𝑤𝑖𝑡ℎ 𝑎 ℎ𝑢𝑚𝑎𝑛 𝑝𝑒𝑟𝑠𝑝𝑒𝑐𝑡𝑖𝑣𝑒.
+
+♡ &nbsp; CYBER CRIMINOLOGY &nbsp; · &nbsp; FLORIDA STATE UNIVERSITY &nbsp; ♡
+
+*An exploration of technology, digital culture, privacy, and the people behind it.*
+
+<br/>
+
+✧ ───────────────────────────── ✧
 
 </div>
-
----
 
 <div align="center">
-<sub>THE PERSON BEHIND THE PROFILE</sub>
-</div>
 
-# About Me
+<sub>01 &nbsp; · &nbsp; THE INTRODUCTION</sub>
+
+## A little about me
+
+</div>
 
 I am a Cyber Criminology student at **Florida State University**, pursuing a Computer Science track.
 
-I am fascinated by how technology influences people, institutions, and the world around us. My interests span cybersecurity, digital forensics, AI ethics, and digital privacy.
+I am fascinated by the relationship between technology and human behavior, particularly how cybersecurity, digital investigations, and artificial intelligence shape our increasingly connected world.
 
-Beyond technology, I have a longstanding interest in fashion and design. I am especially curious about how innovation is reshaping creative industries, and how digital experiences can balance creativity with privacy and responsibility.
-
----
+Beyond technology, I have a longstanding love for fashion and design. I am interested in the intersection of creative industries and emerging technology, especially the questions of privacy, ethics, and responsibility that come with digital innovation.
 
 <div align="center">
-<sub>AREAS OF INTEREST</sub>
 
-# The point of view
+✧ ───────────────────────────── ✧
+
+<sub>02 &nbsp; · &nbsp; THE POINT OF VIEW</sub>
+
+## Areas of interest
 
 *Five subjects. One evolving perspective.*
 
 </div>
 
-**01 — CYBERSECURITY**
+♡ **CYBERSECURITY**
 
 Digital security, cyber threats, and risk.
 
-**02 — DIGITAL FORENSICS**
+♡ **DIGITAL FORENSICS**
 
 Cybercrime investigation and digital evidence.
 
-**03 — RESPONSIBLE AI**
+♡ **AI ETHICS & GOVERNANCE**
 
-Governance, transparency, and accountability.
+Responsible AI, transparency, and accountability.
 
-**04 — DIGITAL PRIVACY**
+♡ **DIGITAL PRIVACY**
 
-Data protection and online behavior.
+Data protection, online behavior, and individual autonomy.
 
-**05 — FASHION × TECHNOLOGY**
+♡ **FASHION × TECHNOLOGY**
 
-Digital experiences and privacy-centered design.
-
----
+Digital fashion, virtual experiences, and privacy-centered design.
 
 <div align="center">
-<sub>THE TECHNICAL SIDE</sub>
 
-# Currently in the atelier
+✧ ───────────────────────────── ✧
+
+<sub>03 &nbsp; · &nbsp; THE TECHNICAL EDIT</sub>
+
+## Currently in the atelier
 
 *Learning, experimenting, and building a foundation.*
 
@@ -82,52 +90,59 @@ Digital experiences and privacy-centered design.
 
 **ON THE MOODBOARD**
 
-- Data structures and programming
+- Data structures and programming fundamentals
 - Linux and command-line environments
-- Cybersecurity fundamentals
-- Digital investigations
+- Cybersecurity principles and digital investigations
 - AI governance and corporate responsibility
 
----
-
 <div align="center">
-<sub>RESEARCH NOTES</sub>
 
-# Beyond the screen
+✧ ───────────────────────────── ✧
+
+<sub>04 &nbsp; · &nbsp; RESEARCH & CURIOSITIES</sub>
+
+## Beyond the screen
 
 *Technology is never just technology.*
 
 </div>
 
-**AI & CORPORATE ETHICS**
-
+**AI & CORPORATE ETHICS**  
 How organizations translate responsible AI principles into policies and decisions.
 
-**PRIVACY & DIGITAL CULTURE**
-
+**PRIVACY & DIGITAL CULTURE**  
 How emerging technologies reshape personal data, identity, and autonomy.
 
-**FASHION & INNOVATION**
-
-How digital fashion and virtual experiences can balance creativity with privacy.
-
----
+**FASHION & INNOVATION**  
+How virtual experiences and digital fashion can balance creativity with privacy.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=3&section=footer" width="100%" />
+✧ ───────────────────────────── ✧
 
-# Let's connect.
+<sub>05 &nbsp; · &nbsp; THE NEXT CHAPTER</sub>
+
+## Let's connect ♡
 
 *Curiosity looks good on everyone.*
 
 <br/>
 
-[GitHub](https://github.com/cyberchic638) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/mayukha-mulpuru-8642132b2/)
+<a href="https://github.com/cyberchic638">
+<img src="https://img.shields.io/badge/GITHUB-641E2D?style=for-the-badge&logo=github&logoColor=F5EDE5" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mayukha-mulpuru-8642132b2/">
+<img src="https://img.shields.io/badge/LINKEDIN-963D4B?style=for-the-badge&logo=linkedin&logoColor=F5EDE5" />
+</a>
+
+<br/><br/>
+
+<sub>MADE WITH CURIOSITY &nbsp; ♡ &nbsp; EST. 2026</sub>
 
 <br/>
 
-<sub>MADE WITH CURIOSITY · THE DIGITAL EDITION</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=65&section=footer" width="100%" />
 
 </div>
 
