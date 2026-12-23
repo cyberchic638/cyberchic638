@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=180&section=header&text=MAYUKHA%20MULPURU&fontSize=42&fontColor=F5EDE5&fontAlignY=45&desc=CYBER%20CRIMINOLOGY%20%7C%20TECHNOLOGY%20%7C%20ETHICS&descSize=11&descAlignY=68&descColor=D8B9B4" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=180&section=header&text=MAYUKHA%20MULPURU&fontSize=42&fontColor=F5EDE5&fontAlignY=45&desc=CYBER%20CRIMINOLOGY%20%7C%20CYBERSECURITY%20%7C%20AIETHICS&descSize=11&descAlignY=68&descColor=D8B9B4" width="100%" />
 
 <br/>
 
