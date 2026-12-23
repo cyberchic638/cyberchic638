@@ -1,115 +1,128 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=180&section=header&text=MAYUKHA%20MULPURU&fontSize=42&fontColor=F5EDE5&fontAlignY=45&desc=CYBER%20CRIMINOLOGY%20%7C%20CYBERSECURITY%20%7C%20AIETHICS&descSize=11&descAlignY=68&descColor=D8B9B4" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=240&section=header&text=MAYUKHA%20MULPURU&fontSize=48&fontColor=F5EDE5&fontAlignY=43&desc=THE%20DIGITAL%20EDITION%20%20%7C%20%20EST.%202026&descSize=12&descAlignY=64&descColor=D8B9B4" width="100%" />
 
 <br/>
 
-*An intersection of technology, human behavior, and digital culture.*
+<p>
+  <sub>FLORIDA STATE UNIVERSITY &nbsp; · &nbsp; CYBER CRIMINOLOGY</sub>
+</p>
+
+# Technology, with a human perspective.
+
+*Exploring the space between cybersecurity, digital culture, and responsible innovation.*
 
 <br/>
 
-`FLORIDA STATE UNIVERSITY` &nbsp; · &nbsp; `CYBER CRIMINOLOGY`
+<img src="https://img.shields.io/badge/BASED_IN-TALLAHASSEE%2C_FL-641E2D?style=flat-square" />
+<img src="https://img.shields.io/badge/FOCUS-CYBER_%26_TECHNOLOGY-641E2D?style=flat-square" />
 
 </div>
 
 ---
 
 <div align="center">
-
-## 01 — THE INTRODUCTION
-
+<sub>THE PERSON BEHIND THE PROFILE</sub>
 </div>
+
+### A little about me
 
 I am a Cyber Criminology student at **Florida State University**, pursuing a Computer Science track.
 
-My interests lie in understanding how technology shapes human behavior, security, privacy, and the digital world. I am particularly drawn to the intersection of cybersecurity, digital investigations, and responsible artificial intelligence.
+I am fascinated by the ways technology influences people, institutions, and the world around us. My interests span cybersecurity, digital forensics, AI ethics, and digital privacy.
 
-Beyond technology, I have a longstanding interest in fashion and design. I enjoy exploring how digital innovation can influence creative industries while raising important questions about privacy, ethics, and responsibility.
-
----
-
-<div align="center">
-
-## 02 — AREAS OF INTEREST
-
-*Where technology meets people, policy, and creativity.*
-
-</div>
-
-| FIELD | FOCUS |
-|:---|:---|
-| Cybersecurity | Digital security, cyber threats, and risk |
-| Digital Forensics | Cybercrime investigation and digital evidence |
-| AI Ethics & Governance | Responsible AI, transparency, and accountability |
-| Digital Privacy | Data protection and online behavior |
-| Fashion & Technology | Privacy-centered design and digital experiences |
+I also have a longstanding interest in fashion and design. I am especially curious about how technology is reshaping creative industries, and how innovation can coexist with privacy, ethics, and thoughtful design.
 
 ---
 
 <div align="center">
+<sub>AREAS OF INTEREST</sub>
 
-## 03 — THE TOOLKIT
+# The point of view
 
-*Building technical foundations, one project at a time.*
+*Five subjects. One evolving perspective.*
 
 </div>
 
-**LANGUAGES & DEVELOPMENT**
+|  | |
+|:--|:--|
+| **01 / CYBERSECURITY** | Digital security, threats & risk |
+| **02 / DIGITAL FORENSICS** | Cybercrime, investigation & evidence |
+| **03 / RESPONSIBLE AI** | Governance, transparency & accountability |
+| **04 / DIGITAL PRIVACY** | Data protection & online behavior |
+| **05 / FASHION × TECHNOLOGY** | Digital experiences & privacy-centered design |
+
+---
+
+<div align="center">
+<sub>THE TECHNICAL SIDE</sub>
+
+# Currently in the atelier
+
+*Learning, experimenting, and building a foundation.*
+
+</div>
+
+**THE FOUNDATIONS**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-641E2D?style=flat-square&logo=cplusplus&logoColor=F5EDE5)
 ![Linux](https://img.shields.io/badge/Linux-641E2D?style=flat-square&logo=linux&logoColor=F5EDE5)
 ![Git](https://img.shields.io/badge/Git-641E2D?style=flat-square&logo=git&logoColor=F5EDE5)
 ![GitHub](https://img.shields.io/badge/GitHub-641E2D?style=flat-square&logo=github&logoColor=F5EDE5)
 
-**CURRENTLY EXPLORING**
+**ON THE MOODBOARD**
 
-- Data structures and programming fundamentals
+- Data structures and programming
 - Linux and command-line environments
-- Cybersecurity principles and digital investigations
-- Responsible AI and technology governance
+- Cybersecurity fundamentals
+- Digital investigations
+- AI governance and corporate responsibility
+
+---
+
+<div align="center">
+<sub>RESEARCH NOTES</sub>
+
+# Beyond the screen
+
+*Technology is never just technology.*
+
+</div>
+
+I am interested in how organizations communicate their technological values, how AI governance works in practice, and how emerging digital experiences affect individual privacy.
+
+My research interests include:
+
+**AI & CORPORATE ETHICS**  
+How companies turn responsible AI principles into policies and decisions.
+
+**PRIVACY & DIGITAL CULTURE**  
+How emerging technologies reshape personal data, identity, and autonomy.
+
+**FASHION & INNOVATION**  
+How digital fashion and virtual experiences can balance creativity with privacy.
 
 ---
 
 <div align="center">
 
-## 04 — RESEARCH & CURIOSITIES
+<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=2&section=header" width="100%" />
 
-*Questions worth investigating.*
+<sub>THE NEXT CHAPTER</sub>
+
+# Let's connect.
+
+*Curiosity looks good on everyone.*
+
+<br/>
+
+[GitHub](https://github.com/cyberchic638) &nbsp; · &nbsp; [LinkedIn](YOUR_LINKEDIN_URL)
+
+<br/>
+
+<sub>MADE WITH CURIOSITY &nbsp; · &nbsp; TALLAHASSEE, FLORIDA</sub>
 
 </div>
 
-My academic interests extend beyond how technology works to how organizations develop, communicate, and apply their technological values.
-
-Current areas of curiosity include:
-
-- **AI Governance:** How organizations establish standards for responsible AI.
-- **Corporate Responsibility:** How companies translate ethical commitments into practice.
-- **Digital Privacy:** How emerging technologies affect personal data and individual autonomy.
-- **Fashion & Emerging Technology:** How digital fashion experiences can balance innovation, creativity, and privacy.
-
-I am especially interested in research exploring the relationship between artificial intelligence, corporate ethics, and privacy-centered design.
-
----
-
-<div align="center">
-
-## 05 — LET'S CONNECT
-
-*Always open to learning, collaboration, and new perspectives.*
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-641E2D?style=for-the-badge&logo=github&logoColor=F5EDE5)](https://github.com/cyberchic638)
-
-<br/>
-
-**Florida State University**  
-Cyber Criminology · Computer Science Track
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=641E2D&height=55&section=footer" width="100%" />
-
-</div>
 
