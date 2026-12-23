@@ -151,7 +151,7 @@ How virtual experiences and digital fashion can balance creativity with privacy.
 
 <br/>
 
-<sub>MADE WITH CURIOSITY &nbsp; · &nbsp; TALLAHASSEE, FLORIDA</sub>
+<sub>MADE WITH CURIOSITY &nbsp; · &nbsp;</sub>
 
 </div>
 
